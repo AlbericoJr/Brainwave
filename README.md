@@ -12,7 +12,7 @@
   [![React](https://img.shields.io/badge/React-18.0.0-blue.svg)](https://reactjs.org/)
   [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.0-blue.svg)](https://tailwindcss.com/)
   [![Vite](https://img.shields.io/badge/Vite-4.0.0-purple.svg)](https://vitejs.dev/)
-  [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+  [![Projeto de portfólio](https://img.shields.io/badge/Projeto-Portf%C3%B3lio-blue.svg)](LICENSE)
 </div>
 
 ## 📋 Descrição
@@ -59,7 +59,7 @@ _Experimente todas as funcionalidades diretamente no navegador!_
 1. **Clone o repositório**
 
    ```bash
-   git clone https://github.com/seu-usuario/brainwave.git
+   git clone https://github.com/AlbericoJr/Brainwave.git
    cd brainwave
    ```
 
@@ -153,3 +153,8 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
   <p>Feito com ❤️ usando React e Tailwind CSS</p>
   <p>⭐ Se este projeto te ajudou, considere dar uma estrela!</p>
 </div>
+
+
+## Observações
+
+Este projeto apresenta uma interface de demonstração. Recursos de backend, autenticação e persistência não devem ser considerados implementados sem confirmação no código. Execute `npm run build` e `npm run lint` antes de publicar alterações.
